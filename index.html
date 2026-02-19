@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Gelişmiş Türk AI</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body { font-family: Arial; margin: 20px; background:#f5f5dc; color:#333; }
+input, button { padding:10px; margin:5px 0; width: 100%; }
+#cevap { margin-top:20px; font-weight:bold; color:#b22222; white-space: pre-line; }
+</style>
+</head>
+<body>
+
+<h1>Gelişmiş Türk AI</h1>
+<p>Soru sor, Türk tarihi, kültürü ve yemekleri hakkında cevap al:</p>
+<input type="text" id="soru" placeholder="Sorunu yaz..." />
+<button onclick="cevapVer()">Cevapla</button>
+
+<p id="cevap"></p>
+
+<script>
+function cevapVer() {
+  var soru = document.getElementById("soru").value.toLowerCase();
+  var cevap = "";
+
+  // Atatürk
+  if(soru.includes("atatürk kim")) {
+    cevap = "Mustafa Kemal Atatürk (1881-1938), Türkiye Cumhuriyeti'nin kurucusudur.\nDoğum: Selanik\nBabası: Ali Rıza Efendi\nAnnesi: Zübeyde Hanım\nEğitim: Manastır Askeri İdadisi, Harp Okulu\nÖnemli Savaşlar: Çanakkale, Kurtuluş Savaşı (Sakarya Meydan Muharebesi, Büyük Taarruz)\nİnkılaplar: Harf, Kılık-Kıyafet, Eğitim, Hukuk ve Sanayi devrimleri\nFabrikalar: Sümerbank tekstil, Kağıt, Şeker, Demir-Çelik ve Elektrik tesisleri";
+  } 
+  // İsmet İnönü
+  else if(soru.includes("ismet inönü")) {
+    cevap = "İsmet İnönü (1884-1973), Türkiye Cumhuriyeti'nin ikinci Cumhurbaşkanıdır.\nKurtuluş Savaşı'nda Başkomutan Yardımcısı, Lozan Antlaşması müzakerecisi.\nCumhuriyet dönemi başbakan ve cumhurbaşkanı olarak ülkenin modernleşmesine katkıda bulunmuştur.";
+  } 
+  // Fatih Sultan Mehmet
+  else if(soru.includes("fatih sultan mehmet")) {
+    cevap = "Fatih Sultan Mehmet (1432-1481), İstanbul'u fetheden Osmanlı padişahıdır.\nTahta çıkış: 1451\nÖnemli Fetihler:\n- İstanbul'un Fethi 1453\n- Trabzon Rum İmparatorluğu 1461\n- Mora Seferleri 1460\n- Bosna ve Sırbistan Seferleri 1463-1466\n- Otranto Seferi 1480";
+  } 
+  // Türk kahvesi
+  else if(soru.includes("türk kahvesi")) {
+    cevap = "Türk Kahvesi: Her fincan için 1 tatlı kaşığı kahve ve 1 fincan su ekle.\nArzuya göre şeker ekle.\nCezvede kısık ateşte karıştırarak pişir.\nKöpük oluşunca fincana dök, yanında su ile servis et.";
+  } 
+  // Türk tatlıları
+  else if(soru.includes("türk tatlıları") || soru.includes("tatlılar")) {
+    cevap = "Türk tatlıları:\n- Baklava\n- Kadayıf\n- Künefe\n- Sütlaç\n- Aşure\n- Lokum\n- Revani\n- Güllaç\n- Şekerpare\n- Helva\n- Kazandibi\n- Tulumba\nHer tatlı farklı malzeme ve şerbet ile hazırlanır.";
+  } 
+  // Türk yemekleri
+  else if(soru.includes("türk yemekleri") || soru.includes("yemekler")) {
+    cevap = "Türk yemekleri:\n- Mantı\n- Döner (Adana, Urfa, İskender, Beyti)\n- Lahmacun\n- Kuymak\n- Çılbır\n- Börek\n- İçli Köfte\n- Menemen\n- Pilav\n- Mercimek Köftesi\n- Testi Kebabı\n- Tandır";
+  } 
+  // Türk devletleri
+  else if(soru.includes("türk devletleri") || soru.includes("eski türk devletleri")) {
+    cevap = "Eski Türk devletleri:\n- Büyük Hun İmparatorluğu (M.Ö 220 – M.S 216)\n- Batı Hun İmparatorluğu (370 – 469)\n- Avrupa Hunları (400 – 469)\n- Ak Hun İmparatorluğu (370 – 460)\n- Göktürk İmparatorluğu (552 – 744)\n- Avrupa Avar İmparatorluğu (567 – 822)\n- Hazar Kağanlığı (650 – 969)\n- Uygur Devleti (744 – 840)\n- Karahanlı Devleti (840 – 1212)\n- Altınordu Devleti (1242 – 1502)\n- Timur İmparatorluğu (1370 – 1507)\n- Babür İmparatorluğu (1526 – 1857)\n- Osmanlı İmparatorluğu (1299 – 1922)";
+  } 
+  else {
+    cevap = "Üzgünüm, bunu bilmiyorum. Lütfen başka bir soru sorabilirsin.";
+  }
+
+  document.getElementById("cevap").innerText = cevap;
+}
+</script>
+
+</body>
+  </html>
